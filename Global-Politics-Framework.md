@@ -1,0 +1,1 @@
+![global politics framework](https://github.com/victor891/helloworld-site/blob/master/architecture.PNG)
